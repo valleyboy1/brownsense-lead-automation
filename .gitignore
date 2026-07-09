@@ -1,0 +1,15 @@
+# Apps Script / clasp
+.clasp.json
+.clasprc.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Never commit real secrets if a local .env-style file is ever added
+*.env
+secrets.json

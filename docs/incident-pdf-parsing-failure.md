@@ -72,8 +72,7 @@ Additionally, the original `checkForNewLeads()` had no failure path for this cas
 ---
 
 ## 5. Immediate Fix (Same-Day Workaround)
-
-Manually opened the PDF, pulled Shante Hamm's real contact info (`s.v.hamm@gmail.com`, `205-310-5737`), and re-entered the lead through `leads.html` — which re-triggered the normal pipeline (Brevo intro email → Oracle insert → design generation queue) exactly as if it had come in cleanly.
+Manually opened the PDF, pulled the customer's real contact info, and re-entered the lead through leads.html — which re-triggered the normal pipeline (Brevo intro email → Oracle insert → design generation queue) exactly as if it had come in cleanly.
 
 ---
 
